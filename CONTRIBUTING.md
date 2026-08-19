@@ -1,24 +1,52 @@
-# Contributing Guidelines
+# Contributing to Kiro Powers
 
-Thank you for your interest in contributing to our project. To submit a power please visit https://kiro.dev/powers/submit/
+Thank you for your interest in contributing to Kiro Powers! This guide will help you get started.
 
-## Reporting Bugs/Feature Requests
+## Getting Started
 
-We welcome you to use the GitHub issue tracker to report bugs or suggest features.
+1. Fork the repository
+2. Clone your fork locally
+3. Create a new branch for your feature or fix
 
-When filing an issue, please check existing open, or recently closed, issues to make sure somebody else hasn't already
-reported the issue. Please try to include as much information as you can. Details like these are incredibly useful:
+## Power Structure
 
-* A reproducible test case or series of steps
-* The version of our code being used
-* Any modifications you've made relevant to the bug
-* Anything unusual about your environment or deployment
+Each power is a self-contained directory with the following structure:
+
+```
+powers/
+└── my-power/
+    ├── README.md           # Power documentation
+    ├── power.json          # Power metadata and configuration
+    ├── steering/           # Steering files (workflow guides)
+    └── skills/             # Skill definitions
+```
+
+## Guidelines
+
+### Naming Conventions
+
+- Use lowercase kebab-case for power directory names (e.g., `aws-lambda`, `github-cli`)
+- Use descriptive names that clearly indicate the power's purpose
+
+### Documentation
+
+- Every power must include a `README.md` with usage instructions
+- Include examples where applicable
+- Document any prerequisites or required configuration
+
+### Testing
+
+- Test your power locally before submitting a PR
+- Verify that all steering files and skills load correctly
+- Ensure no breaking changes to existing functionality
+
+## Submitting Changes
+
+1. Commit your changes with a clear, descriptive message
+2. Push your branch to your fork
+3. Open a Pull Request against the `main` branch of `kirodotdev/powers`
+4. Provide a clear description of what your changes do and why
 
 ## Code of Conduct
-This project has adopted the [Amazon Open Source Code of Conduct](https://aws.github.io/code-of-conduct).
-For more information see the [Code of Conduct FAQ](https://aws.github.io/code-of-conduct-faq) or contact
-opensource-codeofconduct@amazon.com with any additional questions or comments.
 
-
-## Security issue notifications
-If you discover a potential security issue in this project we ask that you notify AWS/Amazon Security via our [vulnerability reporting page](http://aws.amazon.com/security/vulnerability-reporting/). Please do **not** create a public github issue.
+Please be respectful and constructive in all interactions. We are committed to providing a welcoming and inclusive experience for everyone.
